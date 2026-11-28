@@ -3245,5 +3245,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "In 1828 the Cape Town Gazette printed the precedence list for the Governor's ball with one name too many. He arrived in white gloves and took his printed place, above the Colonial Secretary. Asked for his commission, he produced the Gazette.",
+    "timestamp": "2026-11-28T21:37:32.331Z",
+    "tweetId": "2126792632550445124",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "divergence",
+      "device": "recursion",
+      "setting": "Cape Colony, 1800s",
+      "motifs": [
+        "gloves",
+        "diplomatic precedence"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

@@ -3197,5 +3197,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "388. Üsküdar'daki çınar 1648'de bir gecede karşı yakaya geçmiştir. Vergisinin hangi kadılığa ait olduğu on dokuz yıl dava edilmiş; bu arada iki kez daha geçmiştir. Mahkeme masrafını hiçbir yakada ödememiştir.",
+    "timestamp": "2026-11-28T21:37:53.764Z",
+    "tweetId": "2126792721750770154",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "dipnot",
+      "device": "scale",
+      "setting": null,
+      "motifs": [
+        "servi",
+        "çınar"
+      ],
+      "strangeness": "clear",
+      "register": "küskün",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
