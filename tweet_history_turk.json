@@ -3217,5 +3217,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Kaşgar, 1069: Yusuf Has Hâcib'in tepsisindeki baklava on sekiz ay eksilmemiş. Kutadgu Bilig o sürede yazıldı. Tepsi hâlâ ılık.",
+    "timestamp": "2026-11-29T13:05:47.848Z",
+    "tweetId": "2127026236731818183",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyir",
+      "device": "petty_cause",
+      "setting": "Karakhanid Kaşgar, 11th c.",
+      "motifs": [
+        "baklava",
+        "Kasım günleri"
+      ],
+      "strangeness": "severe",
+      "register": "akademik",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

@@ -3265,5 +3265,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Axum, c. 340. Buried: Gebre, who led one goat round the stelae each dusk so the dead would count it instead of us. He still does. Unpaid.",
+    "timestamp": "2026-11-29T13:05:28.816Z",
+    "tweetId": "2127026156872352011",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "obituary",
+      "device": "vestigial_office",
+      "setting": "Axum, 4th c.",
+      "motifs": [
+        "a single goat",
+        "laughter"
+      ],
+      "strangeness": "clear",
+      "register": "petty",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
