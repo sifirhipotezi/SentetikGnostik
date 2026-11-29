@@ -3285,5 +3285,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Tyniec Anticipation (1652–1679). Phenomenon at the Benedictine abbey of Tyniec, near Kraków, in which the abbey bells were heard about one hour before they were rung. The abbot ordered them rung anyway, so the sound would not be left owing. Cf. Census of Yasodharapura.",
+    "timestamp": "2026-11-29T21:38:30.152Z",
+    "tweetId": "2127155263132008496",
+    "dryRun": false,
+    "coined": "Tyniec Anticipation",
+    "dice": {
+      "form": "encyclopedia",
+      "device": "wrong_world",
+      "setting": "Polish–Lithuanian Commonwealth, 17th c.",
+      "motifs": [
+        "a monastery library",
+        "bells"
+      ],
+      "strangeness": "wry",
+      "register": "deadpan",
+      "length": "long",
+      "callback": "Census of Yasodharapura"
+    }
   }
 ]

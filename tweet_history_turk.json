@@ -3237,5 +3237,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Hattuşa, şahit Mizramuwa'nın ifadesi: “Batı kaldırıldı. Güneş battı, battığı yer yoktu. Batıya giden kardeşim hâlâ mektup yolluyor, sakalının uzadığını yazıyor.” Hâkim batıdan beklenen haracı silmemiştir.",
+    "timestamp": "2026-11-29T21:38:58.596Z",
+    "tweetId": "2127155382380343401",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ifade",
+      "device": "quiet_loss",
+      "setting": "Hattuşa, 13th c. BCE",
+      "motifs": [
+        "sakal",
+        "tarhana"
+      ],
+      "strangeness": "severe",
+      "register": "küskün",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
