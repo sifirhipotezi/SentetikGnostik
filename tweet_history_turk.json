@@ -3257,5 +3257,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Sinop, 1738. Davacı Ömer, vakıf aşuresini on bir yıldır görmediğini iddia etti. Defterde her yıl dağıtılmış. Hüküm: Ömer tok sayılır.",
+    "timestamp": "2026-11-30T15:02:34.555Z",
+    "tweetId": "2127418012781203666",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "kadi_sicili",
+      "device": "paper_only",
+      "setting": "Ottoman Sinop, 18th c.",
+      "motifs": [
+        "gramofon",
+        "aşure"
+      ],
+      "strangeness": "wry",
+      "register": "akademik",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
