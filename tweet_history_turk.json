@@ -3277,5 +3277,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Kardeşim, bu sene kış redife yazılıp Erzurum'a sevk olundu; Trabzon'a tek tane kar düşmedi. Bedelini vermeye kimsenin parası yetmedi. Annem her sabah pencereyi açıp bekliyor; çocuklar kızakları sandığa kaldırdı. — Trabzon'dan bir mektup, 1897",
+    "timestamp": "2026-12-01T08:26:00.546Z",
+    "tweetId": "2127680601310527633",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "mektup",
+      "device": "category_error",
+      "setting": "Ottoman Trabzon, 1890s",
+      "motifs": [
+        "kar",
+        "tütün"
+      ],
+      "strangeness": "wry",
+      "register": "hüzünlü",
+      "length": "long",
+      "callback": null
+    }
   }
 ]
