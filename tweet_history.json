@@ -3345,5 +3345,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "J. Holt to his brother, Manchester, 1844: Our dray horse, the Duke, was buried Monday. He drew his own hearse. We were charged for both.",
+    "timestamp": "2026-12-02T07:42:04.011Z",
+    "tweetId": "2128031930889458119",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "letter",
+      "device": "record_contradiction",
+      "setting": "Victorian Manchester, 1840s",
+      "motifs": [
+        "a horse with a title",
+        "a missing page"
+      ],
+      "strangeness": "severe",
+      "register": "petty",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

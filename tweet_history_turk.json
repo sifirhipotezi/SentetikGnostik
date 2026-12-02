@@ -3297,5 +3297,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "KUMBARACI DENİZİ (1909– ). Beyoğlu'nda bir arsanın tapu kâtibince sehven “derya” yazılmasıyla oluşan deniz. Üzerindeki on dört hane batmamış, yüzer. Sakinlerinden 1911'den beri balık rüsumu alınır.",
+    "timestamp": "2026-12-02T07:42:27.506Z",
+    "tweetId": "2128032029124284454",
+    "dryRun": false,
+    "coined": "Kumbaracı Denizi",
+    "dice": {
+      "form": "ansiklopedi",
+      "device": "mistranslation",
+      "setting": "Meşrutiyet Pera, 1909",
+      "motifs": [
+        "tapu kâtibi",
+        "pirinç"
+      ],
+      "strangeness": "severe",
+      "register": "akademik",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
