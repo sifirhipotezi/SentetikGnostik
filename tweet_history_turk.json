@@ -3317,5 +3317,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Kayıp cilt: Sultan Keyhüsrev Kösedağ gecesi afyon yutup rüyasında savaşı kazanmış. Ordu da rüyaya gitmiş; sabah dağda yalnız Moğollar varmış.",
+    "timestamp": "2026-12-03T10:00:33.499Z",
+    "tweetId": "2128429171118424504",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyahatname",
+      "device": "petty_cause",
+      "setting": "Mongol-era Sivas, 1240s",
+      "motifs": [
+        "nüfus memuru",
+        "afyon"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

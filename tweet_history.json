@@ -3365,5 +3365,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Hofecho, n. An echo that answers before the call. From a Kreuzberg courtyard, 1923, where a widow calling in her cat heard back tomorrow's price of bread. The Reichsbank set the mark by it until November.",
+    "timestamp": "2026-12-03T10:00:10.149Z",
+    "tweetId": "2128429072996762064",
+    "dryRun": false,
+    "coined": "Hofecho",
+    "dice": {
+      "form": "etymology",
+      "device": "petty_cause",
+      "setting": "Weimar Berlin, 1920s",
+      "motifs": [
+        "echoes",
+        "drought"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
