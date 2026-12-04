@@ -3357,5 +3357,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Halep'te Rumi 1304 senesinin 12 Mart'ı hiç gelmedi. O günün bacı yine de tahsil olundu; tahsildar o günden dönmemiştir.",
+    "timestamp": "2026-12-04T16:44:49.481Z",
+    "tweetId": "2128893295933689948",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "alternatif",
+      "device": "impossible_event",
+      "setting": "Ottoman Halep, 1880s",
+      "motifs": [
+        "bac",
+        "Rumi takvim"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
