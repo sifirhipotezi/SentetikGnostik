@@ -3337,5 +3337,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Mütercim notu: Fransız elçisinin 1726 tarihli mektubundaki \"jeudi\" kelimesine Türkçe karşılık bulamadım. Perşembe o haftadan beri gelmez. Perşembe doğanların isimleri sicilde durur; kendileri bulunamamıştır.",
+    "timestamp": "2026-12-04T07:08:54.956Z",
+    "tweetId": "2128748363789083092",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "mutercim",
+      "device": "quiet_loss",
+      "setting": "Lale Devri İstanbul, 1720s",
+      "motifs": [
+        "kayısı",
+        "elçiler"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

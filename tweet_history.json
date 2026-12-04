@@ -3385,5 +3385,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Rutland, Oct 1786. No hogs here since '81, but we still elect a hog reeve. Tonight he fed the empty pound. It ate. Cf. Eighthman.",
+    "timestamp": "2026-12-04T07:08:28.193Z",
+    "tweetId": "2128748251545260460",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "logbook",
+      "device": "vestigial_office",
+      "setting": "Republic of Vermont, 1780s",
+      "motifs": [
+        "zoos",
+        "scales"
+      ],
+      "strangeness": "clear",
+      "register": "elegiac",
+      "length": "short",
+      "callback": "Eighthman"
+    }
   }
 ]
