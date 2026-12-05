@@ -3417,5 +3417,25 @@
       "length": "long",
       "callback": "Bergama Nahiyesi Mali Yıl Tamimi"
     }
+  },
+  {
+    "text": "Medine, 1930. Davacı Rizeli Osman: Annesinin mektubunda yazan deniz, sağır kefini yitirince hamsilerini de bırakmış. Hüküm: Kâğıt kurudur.",
+    "timestamp": "2026-12-05T21:49:11.098Z",
+    "tweetId": "2129332278694150468",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "kadi_sicili",
+      "device": "script_reform",
+      "setting": "Ottoman Hejaz, Medina, 1900s",
+      "motifs": [
+        "hamsi",
+        "ortaoyunu"
+      ],
+      "strangeness": "clear",
+      "register": "hüzünlü",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

@@ -3465,5 +3465,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Cahokia, decline of (c. 1150–1350). Attributed to a widow who moved one post of the sun circle four paces to dry her mats. The sun began rising over the new post. Almanacs for Collinsville still allow for it.",
+    "timestamp": "2026-12-05T21:48:39.489Z",
+    "tweetId": "2129332146036728136",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "encyclopedia",
+      "device": "petty_cause",
+      "setting": "Cahokia, 12th c.",
+      "motifs": [
+        "almanacs",
+        "customs duties"
+      ],
+      "strangeness": "severe",
+      "register": "scholarly",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
