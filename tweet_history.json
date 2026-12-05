@@ -3445,5 +3445,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Witness, Uruk, c. 2903 BCE: \"The tablets say I have a brother. He draws his barley at the Eanna each month. I have stood in that line for him eleven years. Today the scribe said I had just missed him, and that he has our father's mustache.\"\nHis ration continues.",
+    "timestamp": "2026-12-05T13:06:19.471Z",
+    "tweetId": "2129200696385794543",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "deposition",
+      "device": "paper_only",
+      "setting": "Uruk, c. 2900 BCE",
+      "motifs": [
+        "a ball game",
+        "mustaches"
+      ],
+      "strangeness": "severe",
+      "register": "elegiac",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

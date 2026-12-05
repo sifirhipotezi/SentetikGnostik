@@ -3397,5 +3397,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "1929'da Bergama kütüğünü yeni harfe çeviren kâtip 213 fazla kişi yazdı; ertesi sabah 213 kişi geldi. Bunlar için hangisi doğrudur?\nA) Eski yazıyı okuyamazlar\nB) Kâtibin el yazısıyla imzalar\nC) Yaşları sıfırdır\nD) Mali Yıl Tamimi'ne tabidir\nE) Doğum yerleri kütüktür",
+    "timestamp": "2026-12-05T13:06:54.744Z",
+    "tweetId": "2129200844260196594",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "kpss",
+      "device": "recursion",
+      "setting": "Harf İnkılabı classrooms, 1929",
+      "motifs": [
+        "havai fişek",
+        "kâtip"
+      ],
+      "strangeness": "wry",
+      "register": "deadpan",
+      "length": "long",
+      "callback": "Bergama Nahiyesi Mali Yıl Tamimi"
+    }
   }
 ]
