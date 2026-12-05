@@ -3377,5 +3377,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Konya subaşısına hüküm: Saraydaki tavus kuşunun yeşili kuştan ayrılıp çarşıya inmiş, değdiği kumaşı boyar olmuş. Emr-i şerifim vusûlünde yeşil tutulup kuşa iade oluna. Kuş o günden beri görünmez; yemi yine verile.",
+    "timestamp": "2026-12-05T00:46:39.446Z",
+    "tweetId": "2129014553178415217",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ferman",
+      "device": "category_error",
+      "setting": "Seljuk Konya, 13th c.",
+      "motifs": [
+        "bir mütercim",
+        "tavus kuşu"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

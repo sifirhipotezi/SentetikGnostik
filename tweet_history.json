@@ -3425,5 +3425,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Hear, Novgorod, 1411. The envoys of Ustvolok, a city on no map, have lodged nine years at our expense. Today they asked that we receive their city. It has stood outside the walls since Tuesday. It will wait its turn behind the Germans.",
+    "timestamp": "2026-12-05T00:46:16.236Z",
+    "tweetId": "2129014455866409102",
+    "dryRun": false,
+    "coined": "Ustvolok",
+    "dice": {
+      "form": "proclamation",
+      "device": "scale",
+      "setting": "Novgorod, 12th–15th c.",
+      "motifs": [
+        "ambassadors",
+        "queues"
+      ],
+      "strangeness": "severe",
+      "register": "petty",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
