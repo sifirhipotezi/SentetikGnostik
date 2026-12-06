@@ -3437,5 +3437,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Resmî ilan: Beyrut'ta yalnız Salı günleri açılan Zokak el-Blat muhtarlığı lağvolunmuştur. Muhtarın her Salı denizden çıkan yeni ahaliyi nüfusa yazdığı sonradan anlaşılmıştır. Çıkmaya devam ediyorlar. — İkdam, 1896",
+    "timestamp": "2026-12-06T13:02:49.599Z",
+    "tweetId": "2129562204085387498",
+    "dryRun": false,
+    "coined": "Salı muhtarlığı",
+    "dice": {
+      "form": "gazete",
+      "device": "vestigial_office",
+      "setting": "Ottoman Beirut, 1890s",
+      "motifs": [
+        "muhtar",
+        "Salı günü"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

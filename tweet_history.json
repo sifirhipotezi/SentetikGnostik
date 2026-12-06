@@ -3485,5 +3485,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Records outlive what they record. Sweetness left the tongue in 1611. The sugar duty did not. We still buy it weekly. No one knows why.",
+    "timestamp": "2026-12-06T13:02:26.322Z",
+    "tweetId": "2129562106580353054",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "maxim",
+      "device": "quiet_loss",
+      "setting": null,
+      "motifs": [
+        "sugar",
+        "relics"
+      ],
+      "strangeness": "severe",
+      "register": "petty",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
