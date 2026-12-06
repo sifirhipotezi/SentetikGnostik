@@ -3457,5 +3457,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "UZUN İKİNDİ (1572). Saraybosna sicilinde dokuz günlük ikindi; şehir yaşamadı. O ikindi evlenen on bir gelin hâlâ akşamı bekler.",
+    "timestamp": "2026-12-06T21:40:57.904Z",
+    "tweetId": "2129692598009033087",
+    "dryRun": false,
+    "coined": "Uzun İkindi",
+    "dice": {
+      "form": "ansiklopedi",
+      "device": "paper_only",
+      "setting": "Ottoman Bosnia, Saraybosna, 16th c.",
+      "motifs": [
+        "uzun bir ikindi",
+        "rüya tabiri"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

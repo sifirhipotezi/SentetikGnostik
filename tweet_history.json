@@ -3505,5 +3505,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "ERRATA, p. 140: for \"the lamplighter put out the lamps of Rue Verte at dawn\" read \"the lamplighter put out the dawn over Rue Verte.\" He did so daily until his death in 1802. No one else holds the warrant, so the street has been night since. Rents are reduced by a third.",
+    "timestamp": "2026-12-06T21:40:34.090Z",
+    "tweetId": "2129692498033582422",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "errata",
+      "device": "wrong_world",
+      "setting": null,
+      "motifs": [
+        "umbrellas",
+        "lamplighters"
+      ],
+      "strangeness": "severe",
+      "register": "scholarly",
+      "length": "long",
+      "callback": null
+    }
   }
 ]
