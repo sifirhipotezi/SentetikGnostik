@@ -3477,5 +3477,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "BU TEPEDE 1667'DE VURULAN BİR POSTA GÜVERCİNİNİN AYAĞINDA MEKTUP YERİNE KANDİYE'NİN ÇAN SESİ BULUNMUŞTUR. SES ESİR DEFTERİNE YAZILMIŞ, VENEDİK FİDYESİNİ ÖDEMEMİŞTİR. ŞEHRİN ÇANLARI O GÜNDEN BERİ SESSİZ ÇALAR.",
+    "timestamp": "2026-12-07T14:54:47.173Z",
+    "tweetId": "2129952767485874399",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "tabela",
+      "device": "category_error",
+      "setting": "Girit (Crete) siege of Kandiye, 1660s",
+      "motifs": [
+        "posta güvercini",
+        "mühür"
+      ],
+      "strangeness": "severe",
+      "register": "küskün",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

@@ -3525,5 +3525,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Kaifeng, 1072, 3rd moon. The colour black left the ink overnight; every record is blank. The prefect has charged it with desertion.",
+    "timestamp": "2026-12-07T14:54:10.212Z",
+    "tweetId": "2129952612485349388",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "logbook",
+      "device": "category_error",
+      "setting": "Song-dynasty Kaifeng, 11th c.",
+      "motifs": [
+        "a mountain nobody climbed",
+        "ink"
+      ],
+      "strangeness": "severe",
+      "register": "official",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
