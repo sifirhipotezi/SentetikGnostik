@@ -3497,5 +3497,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Seyahatname'nin kayıp bir varağından: Vulçıtrın'da tahrir emini haneleri sayarken kahvedeki tavla pullarını da nefer diye yazmış. O günden beri oyunda kırılan her pul için mahalleden bir cenaze kalkar. Bu hakir üç el oynadım, iki cenazede saf tuttum.",
+    "timestamp": "2026-12-08T06:02:24.948Z",
+    "tweetId": "2130181179919724975",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyahatname",
+      "device": "surname",
+      "setting": "Ottoman Kosovo vilayeti, 1900s",
+      "motifs": [
+        "tavla",
+        "pekmez"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

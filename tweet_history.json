@@ -3545,5 +3545,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "214. The Ravensholm wedding supper of 9 May 1731 was eaten twice, before and after midnight, by the same 38 guests. Both seating charts survive. In the second, the bride's mother is not beside the vicar.",
+    "timestamp": "2026-12-08T06:02:01.534Z",
+    "tweetId": "2130181081735258452",
+    "dryRun": false,
+    "coined": "Ravensholm wedding supper",
+    "dice": {
+      "form": "footnote",
+      "device": "impossible_event",
+      "setting": null,
+      "motifs": [
+        "a seating chart",
+        "midnight"
+      ],
+      "strangeness": "wry",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
