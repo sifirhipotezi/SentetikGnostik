@@ -3517,5 +3517,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Hata-sevap cetveli, s. 211: \"Has bahçeye 119 lala dikildi\" yerine \"119 lale dikildi\" okunmalıdır. Tashih yetişmemiş; ertesi bahar topraktan 119 lala bitmiştir. Maarif Müdürlüğü maaşa bağlamıştır. Hâlâ şehzade beklerler.",
+    "timestamp": "2026-12-08T20:08:29.644Z",
+    "tweetId": "2130394102457893259",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "hata_sevap",
+      "device": "mistranslation",
+      "setting": null,
+      "motifs": [
+        "lale",
+        "incir"
+      ],
+      "strangeness": "severe",
+      "register": "cumhuriyet",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
