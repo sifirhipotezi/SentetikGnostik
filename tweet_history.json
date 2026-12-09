@@ -3585,5 +3585,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Kolkhoz \"Red Furrow,\" Akmolinsk raion.\n2 Jul 1936: Lentil harvest entered, 4,118 poods.\n19 Jul: Lentils sown.\n30 Sep: Harvest found to match the ledger to the pood. The ledger is commended for vigilance.",
+    "timestamp": "2026-12-09T17:45:14.159Z",
+    "tweetId": "2130720438401851492",
+    "dryRun": false,
+    "coined": "Kolkhoz \"Red Furrow\"",
+    "dice": {
+      "form": "chronology",
+      "device": "record_contradiction",
+      "setting": "Soviet Kazakhstan, 1930s",
+      "motifs": [
+        "abacuses",
+        "lentils"
+      ],
+      "strangeness": "wry",
+      "register": "official",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

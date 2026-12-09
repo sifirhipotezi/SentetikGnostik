@@ -3537,5 +3537,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Safranbolu nâibine hüküm: Yarın kaldırılmıştır. Emr-i şerifim vusûlünde falcılar yalnız dünü okuya. Ahali yaşlanmaz, yalnız yorulur.",
+    "timestamp": "2026-12-09T17:45:33.977Z",
+    "tweetId": "2130720521579069643",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ferman",
+      "device": "quiet_loss",
+      "setting": "Safranbolu, 19th c.",
+      "motifs": [
+        "arı",
+        "falcı"
+      ],
+      "strangeness": "severe",
+      "register": "hüzünlü",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
