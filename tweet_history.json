@@ -3605,5 +3605,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Dispatch of the factor at Kilwa, 1513: The mainland ferry now lands its passengers on the island an hour before it sets out. Merchants waiting at the jetty are met by themselves, already unloaded. The Sultan's men take the fare twice, once from each of them.",
+    "timestamp": "2026-12-10T07:27:35.341Z",
+    "tweetId": "2130927390297833787",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "letter",
+      "device": "plausible_fake",
+      "setting": "Kilwa Sultanate, 16th c.",
+      "motifs": [
+        "ferrymen",
+        "silkworms"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

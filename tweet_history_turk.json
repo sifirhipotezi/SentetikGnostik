@@ -3557,5 +3557,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Podestàya arzuhal. Madde 1: Haritacı Lanfranco 1374'te evimin yanına olmayan bir sokak çizmiş, ertesi sabah sokak oradaydı. Madde 2: Sokak ahalisi beni otuz yıldır tanır. Kızımı içlerinden birine vermişim; çeyizini ben dikmişim.",
+    "timestamp": "2026-12-10T07:28:02.154Z",
+    "tweetId": "2130927502743028042",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "arzuhal",
+      "device": "impossible_event",
+      "setting": "Genoese Galata, 14th c.",
+      "motifs": [
+        "bir haritacı",
+        "çeyiz"
+      ],
+      "strangeness": "severe",
+      "register": "cumhuriyet",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
