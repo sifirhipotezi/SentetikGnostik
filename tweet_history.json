@@ -3645,5 +3645,25 @@
       "length": "medium",
       "callback": "Húsavík Menagerie"
     }
+  },
+  {
+    "text": "Lot 309. Railway timetable, Lamu, 1652. There was no railway. All 11 daily trains ran on time. Provenance: the harbourmaster. Est. £900",
+    "timestamp": "2026-12-11T20:36:26.669Z",
+    "tweetId": "2131488300061937815",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "auction",
+      "device": "impossible_event",
+      "setting": "Swahili coast, Lamu, 17th c.",
+      "motifs": [
+        "train timetables",
+        "coffee"
+      ],
+      "strangeness": "wry",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

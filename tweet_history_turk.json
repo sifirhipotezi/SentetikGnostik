@@ -3597,5 +3597,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Rodos tahriri, 1561: Lindos, 58 hane, 1.633 akçe. Ayrıca bir harf hane diye yazılmış: sağır kef. Köyün muskalarında oturur, vergisini öder. 1928'de alfabeden çıkınca muskalar boşalmış; borcu köye kalmıştır.",
+    "timestamp": "2026-12-11T20:37:02.461Z",
+    "tweetId": "2131488450125688871",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "tahrir",
+      "device": "script_reform",
+      "setting": "Ottoman Rhodes (Rodos), 16th c.",
+      "motifs": [
+        "muska",
+        "kuyruk"
+      ],
+      "strangeness": "wry",
+      "register": "akademik",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
