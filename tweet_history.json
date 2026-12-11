@@ -3625,5 +3625,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Deposition, Malakopea, 1027: \"The refugees left in 968. I still lower bread at dusk. Dusk will not end until the basket comes up empty.\" Clerk: see Húsavík Menagerie. Ration halved; dusk to run long.",
+    "timestamp": "2026-12-11T01:18:53.971Z",
+    "tweetId": "2131196994328686962",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "deposition",
+      "device": "vestigial_office",
+      "setting": "Cappadocia, Byzantine era",
+      "motifs": [
+        "yawning",
+        "an unusually long dusk"
+      ],
+      "strangeness": "clear",
+      "register": "petty",
+      "length": "medium",
+      "callback": "Húsavík Menagerie"
+    }
   }
 ]

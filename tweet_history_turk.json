@@ -3577,5 +3577,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Belgrad sicili, 1748. Muhtevası: Hiç doğmamış bir tüccarın terekesi, 3.517 akçe. Varisler taksime itiraz etmiştir; onlar da doğmamıştır.",
+    "timestamp": "2026-12-11T01:19:13.788Z",
+    "tweetId": "2131197077518422332",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "fihrist",
+      "device": "paper_only",
+      "setting": "Ottoman Belgrade, 18th c.",
+      "motifs": [
+        "akçe",
+        "bir imla hatası"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
