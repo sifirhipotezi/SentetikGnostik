@@ -3617,5 +3617,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Bâbıâli, 1867. Şahit Rıza: \"Boncuğa baktım, çatladı; sonra o bana baktı.\" Kâtip notu: Şahit o gün ölmüş, ifadesini ertesi gün vermiştir.",
+    "timestamp": "2026-12-12T19:24:32.997Z",
+    "tweetId": "2131832595176444049",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ifade",
+      "device": "record_contradiction",
+      "setting": "Bâbıâli bureaucracy, 1860s",
+      "motifs": [
+        "nazar boncuğu",
+        "mehter"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
