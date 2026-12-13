@@ -3685,5 +3685,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Sufets' court, Carthage. The leap month is struck from the world. Debts due in it are void. Its dead are back at work. See Chimney Counter.",
+    "timestamp": "2026-12-13T08:25:43.782Z",
+    "tweetId": "2132029185472299412",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "court",
+      "device": "quiet_loss",
+      "setting": "Carthage, 3rd c. BCE",
+      "motifs": [
+        "leap years",
+        "playing cards"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": "Chimney Counter"
+    }
   }
 ]
