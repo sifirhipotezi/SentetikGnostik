@@ -3677,5 +3677,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Rize nâibine hüküm: Cami kubbesinden dönen yankı ezanı müezzinden önce okur olmuş. Emr-i şerifim vusûlünde yankıya berat verile. Müezzinin sesi kubbede kalmış, kendisi dilsizdir. Bkz. Selanik Eşkâl Hadisesi.",
+    "timestamp": "2026-12-14T20:34:55.494Z",
+    "tweetId": "2132575081264017814",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ferman",
+      "device": "category_error",
+      "setting": "Rize çay fabrikaları, 1950s",
+      "motifs": [
+        "hokka",
+        "kubbe"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": "Selanik Eşkâl Hadisesi"
+    }
   }
 ]

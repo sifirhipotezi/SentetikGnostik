@@ -3725,5 +3725,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Terra Nova wage book, 1911.\nPigeon keeper, 1 man, £4 a month.\nThe birds died at Lyttelton. He still opens the loft at dawn. Eleven come home.",
+    "timestamp": "2026-12-14T20:34:22.479Z",
+    "tweetId": "2132574942734508509",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ledger",
+      "device": "vestigial_office",
+      "setting": "Edwardian Antarctica expeditions",
+      "motifs": [
+        "pigeons",
+        "chess"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
