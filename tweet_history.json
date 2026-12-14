@@ -3705,5 +3705,25 @@
       "length": "short",
       "callback": "Chimney Counter"
     }
+  },
+  {
+    "text": "Minutes, Chang'an granary board. The Wei River has presented an IOU for the water lent to the Grain Canal, under our own seal. Motion to dispute lost, 6 to 5. The river voted. It is taking barges in lieu.",
+    "timestamp": "2026-12-14T01:40:33.063Z",
+    "tweetId": "2132289606741897663",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "minutes",
+      "device": "negotiation",
+      "setting": "Han-dynasty Chang'an",
+      "motifs": [
+        "IOUs",
+        "canals"
+      ],
+      "strangeness": "severe",
+      "register": "petty",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

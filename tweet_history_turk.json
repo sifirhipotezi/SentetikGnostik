@@ -3657,5 +3657,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Hüve'l-Bâkî. Kaftancı Yusuf Efendi'nin ruhuna fâtiha. Sene 989. Taşçı adı uydurmuştu; Yusuf Efendi ertesi hafta Budin'de dükkân açtı.",
+    "timestamp": "2026-12-14T01:40:53.413Z",
+    "tweetId": "2132289692217606411",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "kitabe",
+      "device": "recursion",
+      "setting": "Ottoman Budin, 16th c.",
+      "motifs": [
+        "kaftan",
+        "nergis"
+      ],
+      "strangeness": "clear",
+      "register": "osmanli",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
