@@ -3785,5 +3785,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "ERRATA, p. 94: for \"the hazels of Coldharbour fall in October\" read \"the hazels of Coldharbour fall upward in October.\" The gleaning is let by tender to the Steeplejacks' Guild. Two members were not recovered in 1788.",
+    "timestamp": "2026-12-16T23:52:22.346Z",
+    "tweetId": "2133349546302509068",
+    "dryRun": false,
+    "coined": "Steeplejacks' Guild of Coldharbour",
+    "dice": {
+      "form": "errata",
+      "device": "wrong_world",
+      "setting": null,
+      "motifs": [
+        "hazelnuts",
+        "birthdays"
+      ],
+      "strangeness": "severe",
+      "register": "official",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

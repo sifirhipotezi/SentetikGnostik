@@ -3737,5 +3737,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "312. Çaldıran: Yavuz'un sarayda çıkardığı terlik sabah Tebriz'de, yine Yavuz'un ayağında bulunmuş. Teki iade edilmedi. Bkz. Konya Sahili.",
+    "timestamp": "2026-12-16T23:52:50.186Z",
+    "tweetId": "2133349663076229578",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "dipnot",
+      "device": "petty_cause",
+      "setting": null,
+      "motifs": [
+        "terlik",
+        "Nevruz"
+      ],
+      "strangeness": "severe",
+      "register": "küskün",
+      "length": "short",
+      "callback": "Konya Sahili"
+    }
   }
 ]
