@@ -3697,5 +3697,25 @@
       "length": "medium",
       "callback": "Selanik Eşkâl Hadisesi"
     }
+  },
+  {
+    "text": "1668: Poyraz Basra'ya bir gün erken esti.\n1669: Şehir bir menzil kuzeye kaymış.\n1671: Şattülarap eski yerinden akmaktadır; şehir susuzdur.",
+    "timestamp": "2026-12-16T00:08:27.723Z",
+    "tweetId": "2132991207592612281",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "kronoloji",
+      "device": "divergence",
+      "setting": "Ottoman Basra, 17th c.",
+      "motifs": [
+        "poyraz",
+        "kahve"
+      ],
+      "strangeness": "severe",
+      "register": "akademik",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

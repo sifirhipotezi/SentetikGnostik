@@ -3745,5 +3745,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Art. VI. Austria and Hungary jointly recognise the battle fought in the fog at Schwechat on 12 October 1905, though neither mobilised. Each side buried 61 dead, all Viennese men who spent that evening at home, and say so.",
+    "timestamp": "2026-12-16T00:08:02.443Z",
+    "tweetId": "2132991101485154453",
+    "dryRun": false,
+    "coined": "Battle of Schwechat Fog",
+    "dice": {
+      "form": "treaty",
+      "device": "impossible_event",
+      "setting": "Belle Époque Vienna, 1900s",
+      "motifs": [
+        "fog",
+        "an island that moved"
+      ],
+      "strangeness": "severe",
+      "register": "scholarly",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
