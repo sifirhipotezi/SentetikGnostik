@@ -3717,5 +3717,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Seyahatname'nin kayıp yaprağından: Kayıkçı Bekir beni Üsküdar'a götürdü; Üsküdar yerinde yoktu. Yedi gün denizde bekledik. Sekizinci gün geldi, yokken vergisini ödemişti. Kabristanında yedi taze mezar vardı, taşlarında benim ve Bekir'in adı.",
+    "timestamp": "2026-12-16T15:13:24.765Z",
+    "tweetId": "2133218945490424131",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyahatname",
+      "device": "impossible_event",
+      "setting": "Tanzimat İstanbul, 1840s",
+      "motifs": [
+        "kayıkçı",
+        "fındık"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

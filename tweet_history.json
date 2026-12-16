@@ -3765,5 +3765,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "LOST, Ctesiphon market: one silver drahm. Each street it rolled down fell to the Arabs that day. It is still rolling. Do not stoop.",
+    "timestamp": "2026-12-16T15:12:51.489Z",
+    "tweetId": "2133218806252105906",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "notice",
+      "device": "petty_cause",
+      "setting": "Sasanian Ctesiphon",
+      "motifs": [
+        "a comet",
+        "coins"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
