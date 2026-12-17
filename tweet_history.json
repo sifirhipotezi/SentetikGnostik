@@ -3845,5 +3845,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Kyoto, 974. Witness: 'The Kamo River moved a street west overnight, to where the map misdrew it.' Ruling: fine the mapmaker.",
+    "timestamp": "2026-12-17T23:27:39.061Z",
+    "tweetId": "2133705712882810940",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "deposition",
+      "device": "negotiation",
+      "setting": "Heian Kyoto, 10th c.",
+      "motifs": [
+        "cartographers",
+        "a misprint"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

@@ -3797,5 +3797,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Darülfünun heyeti, Bilecik yolu, 1913: Han duvarında 1702 tarihli bir tefeci ilanı var: \"Taksitle ödeyene ilk ay faiz yok.\" Altında heyet reisi Fuad Bey'in adına 93 kuruş borç kazılı. Bey ödedi; ilk ayı olduğundan faiz alınmadı.",
+    "timestamp": "2026-12-17T23:28:10.113Z",
+    "tweetId": "2133705843065639372",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyir",
+      "device": "anachronism",
+      "setting": "Darülfünun, İstanbul, 1910s",
+      "motifs": [
+        "kuruş",
+        "tefeci"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
