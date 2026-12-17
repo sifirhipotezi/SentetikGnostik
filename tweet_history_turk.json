@@ -3777,5 +3777,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Kaikos köprüsü geçiş defteri, II. Eumenes'in 14. yılı. Köprüden kuzeye geçen 2.381 kişi karşı yakaya varmış, dönen olmamıştır; köprü güneye doğru gün be gün uzamaktadır. Köprübaşı emini dönüş akçesini peşin almaya devam etmiştir. — Fihrist 506",
+    "timestamp": "2026-12-17T18:54:03.100Z",
+    "tweetId": "2133636859259449482",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "fihrist",
+      "device": "wrong_world",
+      "setting": "Hellenistic Pergamon",
+      "motifs": [
+        "köprü",
+        "yorgan"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

@@ -3825,5 +3825,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Lot 388. A fig, picked December 1963 from a tree fruiting on Surtsey, an island then three weeks old. The tree is older than the island. It still ripens each November. Reykjavík's natural history museum disputes the sale. Est. ISK 90,000.",
+    "timestamp": "2026-12-17T18:53:32.781Z",
+    "tweetId": "2133636732079808905",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "auction",
+      "device": "divergence",
+      "setting": "Cold War Iceland, 1960s",
+      "motifs": [
+        "figs",
+        "chimneys"
+      ],
+      "strangeness": "clear",
+      "register": "petty",
+      "length": "long",
+      "callback": null
+    }
   }
 ]
