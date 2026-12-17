@@ -3757,5 +3757,25 @@
       "length": "short",
       "callback": "Konya Sahili"
     }
+  },
+  {
+    "text": "Kamaniçe sayımında kâtip, tüccar Agop'un yerine borç senedini nefer diye yazmış. Senet şimdi Agop'un evinde oturuyor, cizyesini veriyor. Agop defterde yok; kendi kapısından içeri alınmıyor. — Balyos raporu, 1683",
+    "timestamp": "2026-12-17T10:52:25.578Z",
+    "tweetId": "2133515654267355142",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "mektup",
+      "device": "surname",
+      "setting": "Kamaniçe (Podolia), 1670s",
+      "motifs": [
+        "safran",
+        "borç senedi"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

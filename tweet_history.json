@@ -3805,5 +3805,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "An observation follows its event. The Grauwald observatory night log records a comet in 1608. The comet first arrived in 1611, on schedule.",
+    "timestamp": "2026-12-17T10:52:02.702Z",
+    "tweetId": "2133515558423290195",
+    "dryRun": false,
+    "coined": "Grauwald observatory",
+    "dice": {
+      "form": "maxim",
+      "device": "record_contradiction",
+      "setting": null,
+      "motifs": [
+        "observatories",
+        "vinegar"
+      ],
+      "strangeness": "clear",
+      "register": "scholarly",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
