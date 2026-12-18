@@ -3837,5 +3837,25 @@
       "length": "short",
       "callback": "Kumbaracı Denizi"
     }
+  },
+  {
+    "text": "Meriç iskelesine 1451'den beri kayık yanaşmaz; iskele emini yine de her sabah inen yolcuları deftere geçirir. Adlar, o gün Edirne'de ölecek olanların adlarıdır. Emin bir sabah yazmamış; o gün kimse ölmemiş, ertesi gün mezarcılar iki günün işini birden görmüştür.",
+    "timestamp": "2026-12-18T18:43:53.596Z",
+    "tweetId": "2133996690751525224",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "alternatif",
+      "device": "vestigial_office",
+      "setting": "Ottoman Edirne, 15th c.",
+      "motifs": [
+        "iskele",
+        "tren tarifesi"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

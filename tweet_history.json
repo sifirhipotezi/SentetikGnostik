@@ -3885,5 +3885,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Survey notebook, Longyear City, 6 Aug 1923. Rubbed out a glacier I had misdrawn. By morning the valley was bare rock and its melt had flooded Mine 2. The Company has confiscated my eraser and stopped 214 kroner from my pay for the ice. Cf. Mount Harl.",
+    "timestamp": "2026-12-18T18:43:14.282Z",
+    "tweetId": "2133996525856653366",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "logbook",
+      "device": "wrong_world",
+      "setting": "Svalbard coal towns, 1920s",
+      "motifs": [
+        "erasers",
+        "dice"
+      ],
+      "strangeness": "severe",
+      "register": "petty",
+      "length": "long",
+      "callback": "Mount Harl"
+    }
   }
 ]
