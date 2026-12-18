@@ -3817,5 +3817,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Tuşpa tableti, Sarduri'nin 9. yılı: Kanal köyü 26 hane, 58 kavak. Biri dikilmemiş; gölgesinden arpa alınmıştır. Bkz. Kumbaracı Denizi.",
+    "timestamp": "2026-12-18T10:25:07.739Z",
+    "tweetId": "2133871172567666759",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "tahrir",
+      "device": "record_contradiction",
+      "setting": "Urartu, Tuşpa (Van), 8th c. BCE",
+      "motifs": [
+        "kavak",
+        "lokum"
+      ],
+      "strangeness": "clear",
+      "register": "hüzünlü",
+      "length": "short",
+      "callback": "Kumbaracı Denizi"
+    }
   }
 ]

@@ -3865,5 +3865,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "HEAR YE: the silence Her Majesty received from the Sultan has left the Hofburg and sits in the Kohlmarkt. Eleven citizens walked in. They are shouting still. As a royal gift, it may not be returned.",
+    "timestamp": "2026-12-18T10:24:48.417Z",
+    "tweetId": "2133871091466502411",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "proclamation",
+      "device": "category_error",
+      "setting": "Habsburg Vienna, 18th c.",
+      "motifs": [
+        "gifts between rulers",
+        "a particular rhyme"
+      ],
+      "strangeness": "severe",
+      "register": "official",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
