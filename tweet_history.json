@@ -3905,5 +3905,25 @@
       "length": "long",
       "callback": "Mount Harl"
     }
+  },
+  {
+    "text": "In 1539 a court interpreter at Mbanza Kongo translated a two-hour audience with a Portuguese envoy who drowned off Mpinda the year before. Both sides' minutes agree. His widow wrote asking how he sounded.",
+    "timestamp": "2026-12-18T23:27:40.200Z",
+    "tweetId": "2134068105504850383",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "divergence",
+      "device": "impossible_event",
+      "setting": "Kingdom of Kongo, 16th c.",
+      "motifs": [
+        "translators",
+        "libraries"
+      ],
+      "strangeness": "severe",
+      "register": "elegiac",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

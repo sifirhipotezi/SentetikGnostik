@@ -3857,5 +3857,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Kulunuz arz eder: Süleymaniye'de dün atılan cirit, otuz iki yıl önce beşikteyken alnıma değmiş. Atanı arayın; daha doğmamıştır.",
+    "timestamp": "2026-12-18T23:28:01.859Z",
+    "tweetId": "2134068196387045737",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "arzuhal",
+      "device": "scale",
+      "setting": "Süleymaniye külliyesi, 1550s",
+      "motifs": [
+        "cirit",
+        "telgraf"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
