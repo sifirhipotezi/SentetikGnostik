@@ -3925,5 +3925,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "BENEATH THE FIRST PIER OF MOHENJO-DARO'S INDUS BRIDGE LIES ITS BUILDER, BURIED WITH HIS SEAL c. 2310 BCE. THAT SEAL IS PRESSED INTO EVERY BRICK OF THE LAST PIER, FIRED NINETEEN YEARS LATER. EXCAVATORS FOUND IT IN 1926, STILL CLOSED IN HIS HAND.",
+    "timestamp": "2026-12-19T09:56:41.207Z",
+    "tweetId": "2134226402702487791",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "marker",
+      "device": "record_contradiction",
+      "setting": "Mohenjo-daro, c. 2300 BCE",
+      "motifs": [
+        "bridges",
+        "potatoes"
+      ],
+      "strangeness": "clear",
+      "register": "scholarly",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

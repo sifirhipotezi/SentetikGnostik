@@ -3877,5 +3877,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Mütercim notu: 1856 Bozcaada gümrük defterindeki 'deñiz'i yeni harflere sağır kefsiz aktardık. Ada ile karşı kıyı arası o günden beri diz boyu. Şarap fıçıları yürüyerek geçiriliyor; kayık rüsumu hâlâ alınıyor.",
+    "timestamp": "2026-12-19T09:57:09.277Z",
+    "tweetId": "2134226520415559826",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "mutercim",
+      "device": "script_reform",
+      "setting": "Bozcaada wine trade, 19th c.",
+      "motifs": [
+        "tuğra",
+        "ayı oynatıcısı"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
