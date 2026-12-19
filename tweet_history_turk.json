@@ -3917,5 +3917,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "KAFFA ÖNÜ MUHAREBESİ (1475). Gedik Ahmed Paşa gelmeden üç gün önce surlardan seyredilen, fakat hiçbir ordunun savaşmadığı muharebe. Ertesi sabah ovada devrik bir yeniçeri kazanı bulunmuştur. Ocak, kazanın bedelini hâlâ Cenevizlilerden istemektedir.",
+    "timestamp": "2026-12-19T21:01:39.303Z",
+    "tweetId": "2134393747437715528",
+    "dryRun": false,
+    "coined": "Kaffa Önü Muharebesi",
+    "dice": {
+      "form": "ansiklopedi",
+      "device": "impossible_event",
+      "setting": "Genoese Kaffa (Crimea), 15th c.",
+      "motifs": [
+        "yeniçeri kazanı",
+        "iflas"
+      ],
+      "strangeness": "clear",
+      "register": "küskün",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

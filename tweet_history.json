@@ -3965,5 +3965,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "WANTED, Dordrecht: a messenger for the post to Wulpendijk, drowned in 1421. Its letters still arrive weekly. Replies go out at low tide.",
+    "timestamp": "2026-12-19T21:01:16.211Z",
+    "tweetId": "2134393650645725420",
+    "dryRun": false,
+    "coined": "Wulpendijk post",
+    "dice": {
+      "form": "notice",
+      "device": "vestigial_office",
+      "setting": "Burgundian Netherlands, 15th c.",
+      "motifs": [
+        "telegrams",
+        "post offices"
+      ],
+      "strangeness": "severe",
+      "register": "scholarly",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
