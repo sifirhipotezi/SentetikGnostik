@@ -3945,5 +3945,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "62. Under the locust treaty of 716 the swarm took its agreed tenth of the Wei valley millet each summer and left the rest. The Ministry of Revenue issued a receipt. The swarm ate it, which counted as a signature.",
+    "timestamp": "2026-12-19T15:25:51.999Z",
+    "tweetId": "2134309243490590784",
+    "dryRun": false,
+    "coined": "locust treaty of 716",
+    "dice": {
+      "form": "footnote",
+      "device": "negotiation",
+      "setting": "Tang-dynasty Chang'an, 8th c.",
+      "motifs": [
+        "receipts",
+        "tobacco"
+      ],
+      "strangeness": "wry",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

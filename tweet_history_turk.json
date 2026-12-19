@@ -3897,5 +3897,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Birgi tulumbacıları yangına 1342'den beri 37 akçe öderdi. Son tulumbacı öldü; yangın alacağını çarşıdan alacak. — Takvîm-i Vekāyi, 1879",
+    "timestamp": "2026-12-19T15:26:18.187Z",
+    "tweetId": "2134309353406566550",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "gazete",
+      "device": "negotiation",
+      "setting": "Beylik-era Aydın and Birgi, 14th c.",
+      "motifs": [
+        "tulumbacılar",
+        "kalemtıraş"
+      ],
+      "strangeness": "severe",
+      "register": "hüzünlü",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
