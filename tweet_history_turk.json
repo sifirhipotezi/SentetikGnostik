@@ -3977,5 +3977,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Musul kadısına hüküm: Defterdeki imaret yoktur; yine de her gün 211 fakir oradan tok dönüyor. Vusûlünde imaretin pirinç öşrü alına.",
+    "timestamp": "2026-12-20T21:18:22.961Z",
+    "tweetId": "2134760345088770323",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ferman",
+      "device": "paper_only",
+      "setting": "Ottoman Mosul, 18th c.",
+      "motifs": [
+        "pilav",
+        "güneş tutulması"
+      ],
+      "strangeness": "severe",
+      "register": "cumhuriyet",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

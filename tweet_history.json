@@ -4025,5 +4025,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Q: Where did the lane lead?\nA: Old China Street had two ends until 1782, when a third opened onto a river that is not the Pearl. Boats came up it. The Hoppo charged wharfage. Men who walked down never came back, but their rent arrived every month.",
+    "timestamp": "2026-12-20T21:18:03.512Z",
+    "tweetId": "2134760263434097045",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "transcript",
+      "device": "wrong_world",
+      "setting": "Qing Canton, 18th c.",
+      "motifs": [
+        "street names",
+        "oysters"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]
