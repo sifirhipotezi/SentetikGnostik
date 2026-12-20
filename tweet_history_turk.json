@@ -3937,5 +3937,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Diyarbekir menzil defteri, 1758: Düğün alayı Harput yoluna çıkmış, gelin aynı akşam dul dönmüştür. Damadın doğumu 1781'e yazılıdır.",
+    "timestamp": "2026-12-20T10:00:18.190Z",
+    "tweetId": "2134589700765839838",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyir",
+      "device": "record_contradiction",
+      "setting": "Ottoman Diyarbekir, 18th c.",
+      "motifs": [
+        "düğün",
+        "meddah"
+      ],
+      "strangeness": "severe",
+      "register": "hüzünlü",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
