@@ -4005,5 +4005,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Nikephoros (r. 1349), Grand Komnenos of Trebizond for eleven days, proclaimed by every town crier and seen by no one. He was well liked.",
+    "timestamp": "2026-12-20T15:39:46.345Z",
+    "tweetId": "2134675130991128794",
+    "dryRun": false,
+    "coined": "Nikephoros (r. 1349)",
+    "dice": {
+      "form": "encyclopedia",
+      "device": "paper_only",
+      "setting": "Empire of Trebizond, 14th c.",
+      "motifs": [
+        "a pilgrimage",
+        "town criers"
+      ],
+      "strangeness": "wry",
+      "register": "official",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
