@@ -4065,5 +4065,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Praskovya Somova to her sister, Tobolsk, 1834: The notary Ilyin registered my brother's will on the 9th. My brother died on the 11th, of the cause named in the will, at the hour named in it. Ilyin charged extra for the wait.",
+    "timestamp": "2026-12-21T21:59:42.930Z",
+    "tweetId": "2135133134484050391",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "letter",
+      "device": "record_contradiction",
+      "setting": "Imperial Russia, Tobolsk, 1830s",
+      "motifs": [
+        "oxen",
+        "notaries"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

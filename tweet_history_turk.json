@@ -4017,5 +4017,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Bir tarih hocasının Ankara'dan mektubu, 1924: Taşhan'daki aşçı, kuru fasulye için numaralı tahta fiş veriyor. Sicile göre dükkân aynı fişleri 1593'te de dağıtmış; kayıt 88.206 numarada kesilir. Bugün elime 88.207 verildi. Aradaki 331 yılda kimse sıra beklememiştir.",
+    "timestamp": "2026-12-21T22:00:23.431Z",
+    "tweetId": "2135133304328262042",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "mektup",
+      "device": "anachronism",
+      "setting": "Ankara, 1924",
+      "motifs": [
+        "martı",
+        "kuru fasulye"
+      ],
+      "strangeness": "severe",
+      "register": "akademik",
+      "length": "long",
+      "callback": null
+    }
   }
 ]
