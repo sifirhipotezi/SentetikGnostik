@@ -4045,5 +4045,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Let it be known in the Maidan: the wind is paid its 61 tomans and will take no more children. It has returned eleven. They are not ours.",
+    "timestamp": "2026-12-21T11:37:44.962Z",
+    "tweetId": "2134976611753644412",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "proclamation",
+      "device": "negotiation",
+      "setting": "Safavid Isfahan, 17th c.",
+      "motifs": [
+        "gramophones",
+        "menageries"
+      ],
+      "strangeness": "severe",
+      "register": "scholarly",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

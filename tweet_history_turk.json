@@ -3997,5 +3997,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Zeytinlik sessizliğinin bekçi Kallias aleyhine açtığı dava. Efes, MS 141. Kapsam: Sessizlik davacı olarak dinlenmiş, tutanağa yalnız sustuğu yazılmıştır. Kazanmış; bekçi o gün dilini sessizliğe teslim etmiştir.",
+    "timestamp": "2026-12-21T11:38:06.873Z",
+    "tweetId": "2134976703596224599",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "fihrist",
+      "device": "category_error",
+      "setting": "Roman Ephesus",
+      "motifs": [
+        "zeytin",
+        "bekçi"
+      ],
+      "strangeness": "severe",
+      "register": "hüzünlü",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
