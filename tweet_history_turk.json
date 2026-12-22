@@ -4037,5 +4037,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Tamim, madde 2: 1372 tarihli Trabzon defterinde surun hiç yapılmamış bir burcu için 19 aspron tamir bedeli yazılmıştır. Kâtip mürekkebi kurutunca burç bir gecede yükselmiştir. İçindeki nöbetçinin maaşını müdürlüğümüz ödemektedir.",
+    "timestamp": "2026-12-22T11:11:46.422Z",
+    "tweetId": "2135332462607933758",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "tahrir",
+      "device": "recursion",
+      "setting": "Empire of Trebizond, 14th c.",
+      "motifs": [
+        "palamut",
+        "sur"
+      ],
+      "strangeness": "severe",
+      "register": "cumhuriyet",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
