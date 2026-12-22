@@ -4105,5 +4105,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "38. Goa had a fifth direction, east of east, from which the pepper came, until it was removed in 1543. The border with Bijapur now runs nowhere. Customs still post a guard on it (cf. Whitstable Oyster Guild).",
+    "timestamp": "2026-12-22T20:16:54.304Z",
+    "tweetId": "2135469649370153150",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "footnote",
+      "device": "quiet_loss",
+      "setting": "Portuguese Goa, 16th c.",
+      "motifs": [
+        "pepper",
+        "borders"
+      ],
+      "strangeness": "wry",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": "Whitstable Oyster Guild"
+    }
   }
 ]

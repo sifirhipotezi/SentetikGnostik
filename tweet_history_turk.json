@@ -4057,5 +4057,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Tekzip: 1648'de Magosa gümrüğünden uçurulan uçurtma inmemiştir. İpi tutan kâtip 1691'de öldü; ip hâlâ gergin. — Takvîm-i Vekāyi, 1866",
+    "timestamp": "2026-12-22T20:17:22.959Z",
+    "tweetId": "2135469769633472544",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "gazete",
+      "device": "impossible_event",
+      "setting": "Ottoman Cyprus, 17th c. (customs and trade only)",
+      "motifs": [
+        "uçurtma",
+        "tarhana"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
