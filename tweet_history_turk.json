@@ -4077,5 +4077,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "ÇINARLI'YA GİTMEK (deyim) İz bırakmadan kaybolmak. Aslı: Gümrük defterlerinde 1736'dan beri her yıl gemi kabul eden Çınarlı iskelesi. İskele ne haritada ne sahilde vardır. Oraya yola çıkan gemiler defterine eksiksiz varmıştır.",
+    "timestamp": "2026-12-23T11:17:49.017Z",
+    "tweetId": "2135696371265286217",
+    "dryRun": false,
+    "coined": "Çınarlı iskelesi",
+    "dice": {
+      "form": "lugat",
+      "device": "paper_only",
+      "setting": null,
+      "motifs": [
+        "gümrük",
+        "çınar"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
