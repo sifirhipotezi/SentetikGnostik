@@ -4097,5 +4097,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "MALAZGİRT SÜKÛTU (1071). Savaşın akşamı ovaya çöken sessizlik, Selçuklu ordu defterine asker olarak yazılmış, kendisine ovadaki tek servi ikta edilmiştir. Vefatı hiçbir kayda geçmemiştir. Servinin dibinde o günden beri kuş ötmez; iktaın öşrü hâlâ eksiksiz toplanır.",
+    "timestamp": "2026-12-23T19:53:06.479Z",
+    "tweetId": "2135826048432386505",
+    "dryRun": false,
+    "coined": "Malazgirt Sükûtu",
+    "dice": {
+      "form": "ansiklopedi",
+      "device": "category_error",
+      "setting": "Malazgirt, 1071",
+      "motifs": [
+        "salep",
+        "servi"
+      ],
+      "strangeness": "severe",
+      "register": "hüzünlü",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

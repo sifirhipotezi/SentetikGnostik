@@ -4145,5 +4145,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Deposition of Rifat, porter, Selanik, 1896: \"The kadı's order was meant to permit kites on the quay. The clerk wrote 'children.' Since it was posted, ours rise at dusk on cotton string and we haul them down by hand.\" The court finds the order valid as written.",
+    "timestamp": "2026-12-23T19:52:36.752Z",
+    "tweetId": "2135825923744178429",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "deposition",
+      "device": "mistranslation",
+      "setting": "Ottoman Thessaloniki, 1890s",
+      "motifs": [
+        "kites",
+        "a single goat"
+      ],
+      "strangeness": "severe",
+      "register": "scholarly",
+      "length": "long",
+      "callback": null
+    }
   }
 ]
