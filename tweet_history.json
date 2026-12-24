@@ -4165,5 +4165,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "An event needs only a receipt. The Dunholt fireworks of 1671 were invoiced, fired and paid for; three roofs burned. No one saw a light.",
+    "timestamp": "2026-12-24T00:03:14.430Z",
+    "tweetId": "2135888996446212592",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "maxim",
+      "device": "paper_only",
+      "setting": null,
+      "motifs": [
+        "fireworks",
+        "a sermon that ran long"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

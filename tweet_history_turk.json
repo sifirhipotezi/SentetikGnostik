@@ -4117,5 +4117,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Hata-Sevap Cetveli, s. 302: '1935 sayımında Hilmi Efendi'nin hanesine beş nüfus yazıldı' yerine 'dört nüfus ve bir kedi yazıldı' okunmalıdır. Hanede kedi yoktu. Ertesi sabah en küçük oğul yoktu, kedi vardı; kayıt doğrudur.",
+    "timestamp": "2026-12-24T00:04:18.941Z",
+    "tweetId": "2135889266999779732",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "hata_sevap",
+      "device": "surname",
+      "setting": null,
+      "motifs": [
+        "Kasım günleri",
+        "kedi"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
