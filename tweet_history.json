@@ -4205,5 +4205,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Q: Who owns the salt pans now?\nPARK (fisherman, Ganghwa, 1681): The sea. It sued before the magistrate and won. The tide comes in twice a day to collect rent.\nQ: And if you don't pay?\nPARK: The bell under the bay rings. Next morning a house is wet to the roof.",
+    "timestamp": "2026-12-24T19:53:06.446Z",
+    "tweetId": "2136188436025684061",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "transcript",
+      "device": "negotiation",
+      "setting": "Joseon Korea, 17th c.",
+      "motifs": [
+        "bells",
+        "a gate nobody uses"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

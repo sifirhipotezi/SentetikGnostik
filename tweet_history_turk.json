@@ -4157,5 +4157,25 @@
       "length": "long",
       "callback": "Malazgirt Ara Harbi"
     }
+  },
+  {
+    "text": "Bahçesaray'da Abdurrahim, hicrî yılın kısa kaldığı on bir günde doğdu, evlendi, öldü. Hiçbir takvim onu tanımaz. Divitimizi götürdü.",
+    "timestamp": "2026-12-24T19:53:26.487Z",
+    "tweetId": "2136188520398254295",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "alternatif",
+      "device": "calendar",
+      "setting": "Crimean Khanate, Bahçesaray, 18th c.",
+      "motifs": [
+        "divit",
+        "çay"
+      ],
+      "strangeness": "severe",
+      "register": "küskün",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
