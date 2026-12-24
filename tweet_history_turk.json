@@ -4137,5 +4137,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Köln-Deutz işçi yurdu nöbet defteri, Şubat 1966: Kar yağarken koridorda biri 'Bozaaa' diye bağırmış, on dokuz bardak dağıtmış. İmzası alınmıştır: Bozacı Rıza, Vefa, 1909'da vefat. Tarih hanesi, Malazgirt Ara Harbi şehitlerininki gibi boş kalmıştır.",
+    "timestamp": "2026-12-24T11:17:12.426Z",
+    "tweetId": "2136058605640052795",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyir",
+      "device": "record_contradiction",
+      "setting": "Turkish guest workers in Köln, 1960s",
+      "motifs": [
+        "kar",
+        "boza"
+      ],
+      "strangeness": "clear",
+      "register": "hüzünlü",
+      "length": "long",
+      "callback": "Malazgirt Ara Harbi"
+    }
   }
 ]
