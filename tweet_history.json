@@ -4225,5 +4225,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Mudanya, 1572: a lighthouse that was never built was lit every night. I rendered 'fener' as 'lighthouse.' The 1911 edition had 'lantern,' and there one man held it aloft all year. His widow still writes to me about the oil.",
+    "timestamp": "2026-12-24T23:59:22.726Z",
+    "tweetId": "2136250412445704395",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "translator",
+      "device": "impossible_event",
+      "setting": "Ottoman Bursa, 16th c.",
+      "motifs": [
+        "bees",
+        "lighthouses"
+      ],
+      "strangeness": "severe",
+      "register": "petty",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

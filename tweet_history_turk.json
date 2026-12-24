@@ -4177,5 +4177,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "1613: Muha'da Hacı Selim, kayıp yüzüğünü kadıya bildirmiş.\n1618: Yüzük bulundu; Muha'da Hacı Selim diye biri hiç yaşamamış.\n1624: Yüzüğü takan gümrük emini Ali Ağa defterlerden kalkmış, yerine Hacı Selim yazılmıştır.",
+    "timestamp": "2026-12-24T23:59:46.419Z",
+    "tweetId": "2136250511821344832",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "kronoloji",
+      "device": "paper_only",
+      "setting": "Ottoman Yemen, Mocha coffee port, 17th c.",
+      "motifs": [
+        "kayıp bir yüzük",
+        "tuz"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
