@@ -4217,5 +4217,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "İETT Sefer Cetveli, Kadıköy–Moda hattı, 1958. Kapsam: Dizgi hatasıyla eklenen Kayısılık durağı, cetvel basılınca Moda Caddesi'nde belirmiştir. Durakta bekleyen yedi kişinin doğum tarihi, baskı tarihidir. Bkz. Aşçıbaşı Cetveli.",
+    "timestamp": "2026-12-25T19:39:50.721Z",
+    "tweetId": "2136547486638756043",
+    "dryRun": false,
+    "coined": "Kayısılık durağı",
+    "dice": {
+      "form": "fihrist",
+      "device": "recursion",
+      "setting": "İstanbul tramvayları, 1950s",
+      "motifs": [
+        "kayısı",
+        "eldiven"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": "Aşçıbaşı Cetveli"
+    }
   }
 ]

@@ -4265,5 +4265,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Santa Ana, of Mutriku, 1578. Whales were removed from the world on 9 June. The hold still has 312 sealed barrels of their oil. Our harpooner is in gaol for killing an animal that never was.",
+    "timestamp": "2026-12-25T19:39:13.439Z",
+    "tweetId": "2136547330266652940",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "logbook",
+      "device": "quiet_loss",
+      "setting": "Basque whaling ports, 16th c.",
+      "motifs": [
+        "prisons",
+        "seals and wax"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
