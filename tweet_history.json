@@ -4285,5 +4285,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Samarkand, 1441. The shoe-keeper at the Shah-i-Zinda tombs is dismissed. The dead who come out on Tuesdays will mind their own shoes.",
+    "timestamp": "2026-12-25T23:47:35.089Z",
+    "tweetId": "2136609832337891589",
+    "dryRun": false,
+    "coined": "Shoe-Keeper of the Shah-i-Zinda",
+    "dice": {
+      "form": "notice",
+      "device": "vestigial_office",
+      "setting": "Timurid Samarkand, 15th c.",
+      "motifs": [
+        "Tuesdays",
+        "shoes"
+      ],
+      "strangeness": "clear",
+      "register": "official",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

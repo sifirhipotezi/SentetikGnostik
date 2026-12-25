@@ -4237,5 +4237,25 @@
       "length": "medium",
       "callback": "Aşçıbaşı Cetveli"
     }
+  },
+  {
+    "text": "Göçükten çıkan 1851 tarihli yazma nüshanın sonunda benim imzam vardır. 1929 doğumluyum. Nüshanın bana teslimini arz ederim. — Zonguldak, 1956",
+    "timestamp": "2026-12-25T23:48:01.419Z",
+    "tweetId": "2136609942710939724",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "arzuhal",
+      "device": "record_contradiction",
+      "setting": "Zonguldak coal mines, 1950s",
+      "motifs": [
+        "yazma bir nüsha",
+        "saka"
+      ],
+      "strangeness": "wry",
+      "register": "osmanli",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
