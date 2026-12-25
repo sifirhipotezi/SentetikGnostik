@@ -4245,5 +4245,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Qadi of Kilwa, 1338: the Sabi runs downhill to Great Zimbabwe from both ends. No upstream fare may be charged, there being no upstream.",
+    "timestamp": "2026-12-25T11:24:50.314Z",
+    "tweetId": "2136422914107068593",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "court",
+      "device": "wrong_world",
+      "setting": "Great Zimbabwe, 14th c.",
+      "motifs": [
+        "the letter Q",
+        "a monastery library"
+      ],
+      "strangeness": "wry",
+      "register": "scholarly",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

@@ -4197,5 +4197,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Şahit Mustafa: \"Sessizlik kavuğunu çıkarıp yanımda oturdu.\" Sükût şahit kabul edilmiş; ifadesi boş satırdır. — Mısır kadısı sicili, 1582",
+    "timestamp": "2026-12-25T11:25:09.284Z",
+    "tweetId": "2136422993685586052",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ifade",
+      "device": "category_error",
+      "setting": "Ottoman Cairo, 16th c.",
+      "motifs": [
+        "kavuk",
+        "gül"
+      ],
+      "strangeness": "clear",
+      "register": "osmanli",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
