@@ -4305,5 +4305,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "IN THIS HALL ON 9 MAY 1662 THE GROCERS' COMPANY ADMITTED ELIAS CRANE TO ITS FREEDOM, WITNESSED BY FOUR WARDENS. NO ONE STOOD BEFORE THEM. HE HAS KEPT A SUGAR SHOP IN BUCKLERSBURY SINCE, AND HIS SCALES HAVE BEEN SEARCHED AND FOUND TRUE ELEVEN TIMES.",
+    "timestamp": "2026-12-26T10:53:33.494Z",
+    "tweetId": "2136777429947441398",
+    "dryRun": false,
+    "coined": "Elias Crane, freeman of the Grocers' Company",
+    "dice": {
+      "form": "marker",
+      "device": "record_contradiction",
+      "setting": "Restoration London, 1660s",
+      "motifs": [
+        "scales",
+        "sugar"
+      ],
+      "strangeness": "clear",
+      "register": "scholarly",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

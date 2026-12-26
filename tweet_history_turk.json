@@ -4257,5 +4257,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "KORDON MUKAVELESİ (1868). Rıhtım için imzalanan sözleşmenin altında üçüncü bir imza vardır; mürekkebi deniz suyudur. O günden beri dalga, fırtınada dahi rıhtımı aşmaz. Sureti her yıl tamimle denize tebliğ olunur.",
+    "timestamp": "2026-12-26T10:53:59.132Z",
+    "tweetId": "2136777537476792595",
+    "dryRun": false,
+    "coined": "Kordon Mukavelesi",
+    "dice": {
+      "form": "ansiklopedi",
+      "device": "divergence",
+      "setting": "Ottoman İzmir, Kordon, 1890s",
+      "motifs": [
+        "tapu kâtibi",
+        "antlaşma imzası"
+      ],
+      "strangeness": "clear",
+      "register": "cumhuriyet",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
