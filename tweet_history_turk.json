@@ -4277,5 +4277,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "1934'te Boğaz, Arnavutköy'de bir sokak içeri girdi. Suda kalan haneler hangi soyadını aldı?\nA) Lüfer\nB) Torik\nC) Çinekop\nD) Palamut\nE) Hepsi",
+    "timestamp": "2026-12-26T18:43:28.107Z",
+    "tweetId": "2136895686784217292",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "kpss",
+      "device": "wrong_world",
+      "setting": "Soyadı Kanunu, nüfus idaresi, 1934–35",
+      "motifs": [
+        "sakal",
+        "lüfer"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

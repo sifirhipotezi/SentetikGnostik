@@ -4325,5 +4325,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Register of Rectors, Ragusa, 1452. Between June's Rector and July's, another served his month. No councillor saw him. His one decree stands: forty pounds of honey a year for his chair. The chair is empty. The honey goes.",
+    "timestamp": "2026-12-26T18:42:57.320Z",
+    "tweetId": "2136895557595505017",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "catalog",
+      "device": "paper_only",
+      "setting": "Republic of Ragusa, 15th c.",
+      "motifs": [
+        "queues",
+        "honey"
+      ],
+      "strangeness": "severe",
+      "register": "petty",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
