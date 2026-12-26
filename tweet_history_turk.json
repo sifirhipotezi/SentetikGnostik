@@ -4297,5 +4297,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "BÜYÜK TÜMÜLÜS. İÇİNDE YATAN FRİG KRALI MİLADİ TAKVİMDE ÖLMÜŞ, RUMİ TAKVİMDE ON ÜÇ GÜN DAHA YAŞAMIŞTIR. ARADA GELEN BAYRAMI KAPALI ODASINDA TEK BAŞINA GEÇİRMİŞTİR. YEMEK ARTIKLARI ODADADIR.",
+    "timestamp": "2026-12-26T23:29:21.971Z",
+    "tweetId": "2136967635203985420",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "tabela",
+      "device": "calendar",
+      "setting": "Phrygian Gordion, 8th c. BCE",
+      "motifs": [
+        "bir harf",
+        "bayram"
+      ],
+      "strangeness": "severe",
+      "register": "hüzünlü",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

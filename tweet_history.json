@@ -4345,5 +4345,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Q: Her gloves?\nSON (Erzurum, 1761): Came with a receipt: 'returnable in 30 days.' We buried her in them. Day 29, she returned them.",
+    "timestamp": "2026-12-26T23:28:45.881Z",
+    "tweetId": "2136967483911209297",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "transcript",
+      "device": "anachronism",
+      "setting": "Ottoman Erzurum, 18th c.",
+      "motifs": [
+        "gloves",
+        "apologies"
+      ],
+      "strangeness": "severe",
+      "register": "elegiac",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
