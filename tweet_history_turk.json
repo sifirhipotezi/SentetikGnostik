@@ -4317,5 +4317,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Göbeklitepe taşları on bir bin sene evvel dikildi; şemsiyeyi bu hakir tuttu. Gündeliğim üç akçe. — Seyahatname, kayıp yaprak",
+    "timestamp": "2026-12-27T11:00:33.951Z",
+    "tweetId": "2137141581232906365",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyahatname",
+      "device": "impossible_event",
+      "setting": "Göbeklitepe, c. 9500 BCE",
+      "motifs": [
+        "şemsiye",
+        "Salı günü"
+      ],
+      "strangeness": "wry",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

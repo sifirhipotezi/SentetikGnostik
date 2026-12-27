@@ -4365,5 +4365,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Quipucamayoc Atoc, Cusco, 1519: 'The sea owed the Sapa Inca a year of mit'a. It came inland eleven leagues and worked the terraces at Pisac, salt and all.' Ruled: the sea may return to its coast once the maize is in.",
+    "timestamp": "2026-12-27T11:00:16.308Z",
+    "tweetId": "2137141507325120514",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "deposition",
+      "device": "negotiation",
+      "setting": "Inca Cusco, early 16th c.",
+      "motifs": [
+        "the coastline",
+        "debts"
+      ],
+      "strangeness": "wry",
+      "register": "official",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
