@@ -4337,5 +4337,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Mardin mütesellimine hüküm ki: Narh defterine helvanın tuzlu olduğu sehven yazıldığından şehirde helva tuzlu çıkmaktadır. Emr-i şerifim vusûlünde artan tuz Kale Tuzculuğu'na gönderile. — 1827",
+    "timestamp": "2026-12-27T18:46:11.506Z",
+    "tweetId": "2137258759919452391",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "ferman",
+      "device": "recursion",
+      "setting": "Mardin, 19th c.",
+      "motifs": [
+        "helva",
+        "asma"
+      ],
+      "strangeness": "wry",
+      "register": "osmanli",
+      "length": "medium",
+      "callback": "Kale Tuzculuğu"
+    }
   }
 ]

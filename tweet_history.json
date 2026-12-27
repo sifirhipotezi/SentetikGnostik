@@ -4385,5 +4385,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "THIRST (until 872). A sense, removed from mankind in 872. Baghdad sealed its wells. Its people still die for lack of water, but calmly.",
+    "timestamp": "2026-12-27T18:45:47.428Z",
+    "tweetId": "2137258659004473569",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "encyclopedia",
+      "device": "quiet_loss",
+      "setting": "Abbasid Baghdad, 9th c.",
+      "motifs": [
+        "wells",
+        "eels"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
