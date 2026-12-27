@@ -4405,5 +4405,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Lot 218. Abacus of a district tax inspector, Ulaanbaatar, 1975. On 14 August it assessed 2,139 sheep grazing in Sükhbaatar Square, attested by two militia officers. No such flock existed. Each night the beads return to 2,139. Shelved beside Skerrow, H. Est. on request.",
+    "timestamp": "2026-12-27T23:35:54.907Z",
+    "tweetId": "2137331671154225554",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "auction",
+      "device": "impossible_event",
+      "setting": "Socialist Ulaanbaatar, 1970s",
+      "motifs": [
+        "tax collectors",
+        "a minor heresy"
+      ],
+      "strangeness": "clear",
+      "register": "official",
+      "length": "long",
+      "callback": "H. Skerrow"
+    }
   }
 ]
