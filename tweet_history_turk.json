@@ -4397,5 +4397,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Tekzip: 1882 Eylülünde görülen kuyruklu yıldızın, tellal Hüsnü'nün kaçan güvercinini damdan bağırarak araması üzerine geldiği haberi eksiktir. Yıldız ilana gelmiş, güvercini bulamayınca dönmüştür. Güvercin hâlâ kayıptır; tellala iki kuruş ödenmiştir. — Fırat, 1882",
+    "timestamp": "2026-12-28T23:42:53.033Z",
+    "tweetId": "2137695812830294357",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "gazete",
+      "device": "petty_cause",
+      "setting": "Ottoman Halep, 1880s",
+      "motifs": [
+        "tellal",
+        "bir mütercim"
+      ],
+      "strangeness": "wry",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

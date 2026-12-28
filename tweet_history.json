@@ -4445,5 +4445,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Factor Lowther, Agra, to Surat, 1626: The farman was to close markets during an eclipse. The scribe dropped a word, and it now forbids eclipses. None has darkened Agra since. The court astrologers are paid to observe Lahore's.",
+    "timestamp": "2026-12-28T23:42:18.088Z",
+    "tweetId": "2137695666172285223",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "letter",
+      "device": "mistranslation",
+      "setting": "Mughal Agra, 17th c.",
+      "motifs": [
+        "olives",
+        "eclipses"
+      ],
+      "strangeness": "clear",
+      "register": "official",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
