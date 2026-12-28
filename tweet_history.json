@@ -4425,5 +4425,25 @@
       "length": "long",
       "callback": "H. Skerrow"
     }
+  },
+  {
+    "text": "Burial register, Lübeck, 1371: \"Hinrik Wulf, cooper, died, buried, rose, died, buried, rose,\" A clerk is still paid to add the next comma.",
+    "timestamp": "2026-12-28T12:54:55.387Z",
+    "tweetId": "2137532748172607713",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "obituary",
+      "device": "vestigial_office",
+      "setting": "Hanseatic Lübeck, 14th c.",
+      "motifs": [
+        "commas",
+        "a missing page"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
