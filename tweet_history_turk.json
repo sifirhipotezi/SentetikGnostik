@@ -4437,5 +4437,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Davacı Hasan: Düğün \"Hıdırellez'den sonra\" denmiş, on bir yıl geçmiş. Davalı Mehmed: Kavak mahallesine 1727'den beri Hıdırellez gelmemiş, kızı o günden beri bir gün bile büyümemiş. Komşular tasdik etti. Hüküm: Davacı Kavak'a taşınıp beklesin. — Erzurum sicili, 1738",
+    "timestamp": "2026-12-29T21:08:14.699Z",
+    "tweetId": "2138019284475347026",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "kadi_sicili",
+      "device": "wrong_world",
+      "setting": "Ottoman Erzurum, 18th c.",
+      "motifs": [
+        "Hıdırellez",
+        "çeyiz"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]
