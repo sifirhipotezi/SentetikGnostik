@@ -4417,5 +4417,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Trablusgarp Gümrüğü kantar defteri, 1847. Bir kalem sağır kef ile yazılmıştır. Harf 1928'de kalkınca o kalemin 311 akçesi kasadan da eksilmiştir. Kâtibin adı da aynı harfle yazılmıştı; nüfus kaydı o yıldan beri boştur.",
+    "timestamp": "2026-12-29T12:09:40.276Z",
+    "tweetId": "2137883747953385701",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "fihrist",
+      "device": "script_reform",
+      "setting": "Ottoman Trablusgarp (Tripoli), 19th c.",
+      "motifs": [
+        "akçe",
+        "gramofon"
+      ],
+      "strangeness": "severe",
+      "register": "osmanli",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
