@@ -4525,5 +4525,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "TUESDAYLESS, adj. From the Hejaz Railway, 1908, when Tuesday reached Tabuk six hours behind the timetable. The directorate fined it 311 ostrich feathers. It could not pay and was struck from the line's week. At Tabuk, Wednesday still follows Monday.",
+    "timestamp": "2026-12-30T23:33:22.302Z",
+    "tweetId": "2138418194725437484",
+    "dryRun": false,
+    "coined": "Tuesdayless",
+    "dice": {
+      "form": "etymology",
+      "device": "category_error",
+      "setting": "Ottoman Hejaz railway, 1908",
+      "motifs": [
+        "a currency of feathers",
+        "train timetables"
+      ],
+      "strangeness": "severe",
+      "register": "scholarly",
+      "length": "long",
+      "callback": null
+    }
   }
 ]

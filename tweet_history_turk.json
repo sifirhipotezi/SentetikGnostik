@@ -4477,5 +4477,25 @@
       "length": "medium",
       "callback": "Hamsi Kürsüsü"
     }
+  },
+  {
+    "text": "Hata-Sevap Cetveli: \"Konak Saat Kulesi 1901'de kurulmuştur\" yerine \"Konak Saat Kulesi 1901'de kurulmuştur; İzmir'in 1874 kayıtları bu saate göre tutulmuştur\" okunmalıdır. Saat kurulduğu gün dokuz dakika geri idi. 1874 kayıtları da dokuz dakika geridir.",
+    "timestamp": "2026-12-30T23:33:53.330Z",
+    "tweetId": "2138418324841075132",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "hata_sevap",
+      "device": "record_contradiction",
+      "setting": null,
+      "motifs": [
+        "saat kulesi",
+        "tramvay"
+      ],
+      "strangeness": "severe",
+      "register": "deadpan",
+      "length": "long",
+      "callback": null
+    }
   }
 ]
