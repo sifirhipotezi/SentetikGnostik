@@ -4505,5 +4505,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Diary of citizen Moreau, Paris, 1792: Section banquet at noon. Per the seating chart I sat beside myself. He was older. He passed the salt.",
+    "timestamp": "2026-12-30T11:39:45.918Z",
+    "tweetId": "2138238609727652233",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "logbook",
+      "device": "record_contradiction",
+      "setting": "Revolutionary Paris, 1790s",
+      "motifs": [
+        "noon",
+        "a seating chart"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

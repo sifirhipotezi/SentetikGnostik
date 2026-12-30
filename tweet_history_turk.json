@@ -4457,5 +4457,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "TİFLİS ARA PAZARI (1729-1734). Rumi ve Miladi takvim arasındaki on bir günde kurulan pazar. Borçların vadesi iki takvimde de gelmediğinden faiz hâlâ işler; borçlular pazardan çıkamamıştır. Bkz. Hamsi Kürsüsü.",
+    "timestamp": "2026-12-30T11:40:08.492Z",
+    "tweetId": "2138238704476975272",
+    "dryRun": false,
+    "coined": "Tiflis Ara Pazarı",
+    "dice": {
+      "form": "ansiklopedi",
+      "device": "calendar",
+      "setting": "Ottoman Tiflis trade, 18th c.",
+      "motifs": [
+        "karagöz",
+        "faiz"
+      ],
+      "strangeness": "severe",
+      "register": "akademik",
+      "length": "medium",
+      "callback": "Hamsi Kürsüsü"
+    }
   }
 ]
