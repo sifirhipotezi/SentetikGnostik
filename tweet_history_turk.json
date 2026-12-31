@@ -4497,5 +4497,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Orhun boyunda sayım pulunu yitiren, ertesi sabah obasında bulunamıyor. Pulları kağanın sayımcısı numara kazıyarak dağıtmıştı. Yitik bir pulu bulan çoban iki kez sayılmış, iki çadırda birden uyanmıştır. — 731",
+    "timestamp": "2026-12-31T12:01:59.357Z",
+    "tweetId": "2138606590349451512",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "seyir",
+      "device": "anachronism",
+      "setting": "Orhun valley, Göktürk Khaganate, 8th c.",
+      "motifs": [
+        "nüfus memuru",
+        "satranç"
+      ],
+      "strangeness": "clear",
+      "register": "akademik",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]

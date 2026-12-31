@@ -4545,5 +4545,25 @@
       "length": "long",
       "callback": null
     }
+  },
+  {
+    "text": "Soil survey notebook, Texas County, Okla., 1937. In the margin beside empty Section 9, the surveyor doodled a farmhouse. On the 12th it stood there, with a family who have always lived in it. Later doodles are restricted.",
+    "timestamp": "2026-12-31T12:01:24.660Z",
+    "tweetId": "2138606444844859465",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "catalog",
+      "device": "impossible_event",
+      "setting": "Dust Bowl Oklahoma, 1930s",
+      "motifs": [
+        "lentils",
+        "marginal doodles"
+      ],
+      "strangeness": "clear",
+      "register": "deadpan",
+      "length": "medium",
+      "callback": null
+    }
   }
 ]
