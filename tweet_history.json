@@ -4565,5 +4565,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Lyle, R. Batsmen of Hambleden (1791). Names three men who never lived. They came that spring in pads and are still waiting to bat.",
+    "timestamp": "2026-12-31T20:50:25.308Z",
+    "tweetId": "2138739575053029563",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "bibliography",
+      "device": "recursion",
+      "setting": null,
+      "motifs": [
+        "a ball game",
+        "wigs"
+      ],
+      "strangeness": "wry",
+      "register": "elegiac",
+      "length": "short",
+      "callback": null
+    }
   }
 ]

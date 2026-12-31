@@ -4517,5 +4517,25 @@
       "length": "medium",
       "callback": null
     }
+  },
+  {
+    "text": "Beyrut'a 1 Mart 1312 iki kez gelmiştir. Belediye Meclisi, ikinci mali yılın vergisini 7'ye karşı 4 oyla tahsil etmeye karar vermiştir.",
+    "timestamp": "2026-12-31T20:50:45.596Z",
+    "tweetId": "2138739660113523193",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "zabit",
+      "device": "impossible_event",
+      "setting": "Ottoman Beirut, 1890s",
+      "motifs": [
+        "nazar boncuğu",
+        "Rumi takvim"
+      ],
+      "strangeness": "clear",
+      "register": "osmanli",
+      "length": "short",
+      "callback": null
+    }
   }
 ]
