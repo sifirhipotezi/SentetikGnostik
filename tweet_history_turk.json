@@ -4537,5 +4537,25 @@
       "length": "short",
       "callback": null
     }
+  },
+  {
+    "text": "Priştine muvakkiti Nuri Efendi'nin terekesi, 1906. Madde 3: Kullanılmamış yirmi bir dakika, üç oğluna yedişer dakika taksim olunmuştur. Priştine'nin günü o tarihten beri yirmi bir dakika kısadır. Bkz. Selanik Eşkâl Hadisesi.",
+    "timestamp": "2027-01-01T12:21:11.073Z",
+    "tweetId": "2138973809004740892",
+    "dryRun": false,
+    "coined": null,
+    "dice": {
+      "form": "tereke",
+      "device": "paper_only",
+      "setting": "Ottoman Kosovo vilayeti, 1900s",
+      "motifs": [
+        "muvakkithane",
+        "çeşme"
+      ],
+      "strangeness": "severe",
+      "register": "cumhuriyet",
+      "length": "medium",
+      "callback": "Selanik Eşkâl Hadisesi"
+    }
   }
 ]
